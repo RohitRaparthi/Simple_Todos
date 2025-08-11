@@ -1,0 +1,15 @@
+.listitem {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin: 10px;
+}
+.button {
+  background-color: #ffffff;
+  border: 1px #ff0b37 solid;
+  color: #ff0b37;
+  height: 35px;
+  width: 90px;
+  margin: 10px;
+  border-radius: 10px;
+}
